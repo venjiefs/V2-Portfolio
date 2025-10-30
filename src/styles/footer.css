@@ -1,0 +1,143 @@
+#footer {
+  padding: 4rem 0;
+  width: 100%;
+  color: var(--light);
+  position: relative;
+  overflow: hidden;
+  background: #0f172a;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2.5rem;
+  padding: 0 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.footer-name {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.footer-about {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.footer-about:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-social-link:hover {
+  background-color: var(--primary);
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 0 15px var(--primary), 0 0 25px var(--primary);
+}
+
+.footer-social-img {
+  width: 20px;
+  height: 20px;
+  z-index: 2;
+}
+
+.quick-link-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: white;
+}
+
+.quick-link-list {
+  list-style: none;
+  padding: 0;
+}
+
+.quick-link-item {
+  margin-bottom: 0.75rem;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.quick-link {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.quick-link:hover {
+  color: var(--primary);
+  transform: translateX(5px);
+}
+
+.footer-bottom {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  .footer-col {
+    align-items: center;
+  }
+  .footer-socials {
+    justify-content: center;
+  }
+  .quick-link-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #footer {
+    padding: 3rem 0;
+  }
+  .footer-name {
+    font-size: 1.4rem;
+  }
+  .quick-link-title {
+    font-size: 1.1rem;
+  }
+}

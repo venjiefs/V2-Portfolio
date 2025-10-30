@@ -1,0 +1,70 @@
+#tech {
+  background: radial-gradient(circle at top left, #0f172a, #1a1c29);
+  color: #f8fafc;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.tech-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.tech-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #60a5fa, #f59e0b);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 1rem;
+}
+
+.tech-description {
+  color: #cbd5e1;
+  font-size: 1rem;
+  margin-bottom: 3rem;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1.5rem;
+}
+
+.tech-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transition: 0.3s;
+}
+
+.tech-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.tech-img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 0.5rem;
+  transition: 0.3s;
+}
+
+.tech-card:hover .tech-img {
+  transform: scale(1.1);
+}
+
+.tech-name {
+  font-size: 1rem;
+  color: #f8fafc;
+}
+
+@media (max-width: 768px) {
+  #tech {
+    padding: 4rem 1.5rem;
+  }
+
+  .tech-title {
+    font-size: 2rem;
+  }
+}
